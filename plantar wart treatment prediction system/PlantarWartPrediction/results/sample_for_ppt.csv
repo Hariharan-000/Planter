@@ -1,0 +1,16 @@
+Patient_ID,Predicted_Success_Prob,Outcome,Predicted_Outcome_Label,Predicted_Recovery_Time_weeks,Predicted_Recurrence_Prob,Predicted_Recurrence,Recurrence_Risk_Label,Risk_Index,Treatment_Intensity_Score,Duration_Category,Recommendation
+P0001,0.5548290079315039,Success,1,10.289415768373582,0.5217804941419963,1,High,9,2,Long-term,Combination Therapy + Monitoring
+P0002,0.610461118287132,Success,1,6.661941415934801,0.5398907566865193,1,High,5,3,Long-term,Combination Therapy + Monitoring
+P0003,0.4341097807542427,Failure,0,10.624084732969669,0.6330485918934634,1,High,9,4,Long-term,Combination Therapy + Monitoring
+P0004,0.5005653958200159,Success,1,7.592856754378567,0.4264733820187247,0,High,10,2,Medium-term,Combination Therapy + Monitoring
+P0005,0.501351681918272,Success,1,8.616711102433987,0.5276571185920239,1,High,8,1,Long-term,Combination Therapy + Monitoring
+P0006,0.4571106534381208,Failure,0,9.355452433412633,0.3680445113009407,0,High,6,2,Medium-term,Combination Therapy + Monitoring
+P0007,0.5448248646040765,Success,1,10.693497174035013,0.2508189295618848,0,High,6,1,Long-term,Combination Therapy + Monitoring
+P0008,0.5330013979783422,Success,1,4.7177066309377045,0.30363050874981196,0,High,4,1,Medium-term,Combination Therapy + Monitoring
+P0009,0.4859222438781454,Failure,0,9.60285079903752,0.4461719027333005,0,High,9,3,Long-term,Combination Therapy + Monitoring
+P0010,0.6405427469382853,Success,1,7.4035328946490395,0.6875985313258594,1,High,5,1,Long-term,Combination Therapy + Monitoring
+P0011,0.8234131308543046,Success,1,6.545301833058307,0.15663108066532577,0,High,2,3,Long-term,Standard Treatment
+P0012,0.48346838980434664,Failure,0,8.908479494030276,0.3128160017436044,0,High,5,2,Medium-term,Combination Therapy + Monitoring
+P0013,0.5281358592312226,Success,1,10.997374443401398,0.6132252478050131,1,Medium,1,3,Long-term,Combination Therapy + Monitoring
+P0014,0.6626813779550119,Success,1,5.0848121729552895,0.13324063107179326,0,High,3,2,Medium-term,Combination Therapy + Monitoring
+P0015,0.29640897987873044,Failure,0,8.237206570643561,0.3871362609678078,0,High,11,0,Short-term,Intensive Treatment (Laser/Immunotherapy)

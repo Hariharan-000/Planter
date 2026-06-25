@@ -1,0 +1,13 @@
+{
+  "best_model": "log_reg",
+  "confusion_matrix": [
+    [
+      31,
+      47
+    ],
+    [
+      25,
+      67
+    ]
+  ]
+}
